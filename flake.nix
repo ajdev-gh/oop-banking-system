@@ -2,7 +2,7 @@
   description = "OOP Python Banking System with flake-parts, SQLite, Tkinter GUI, and PyInstaller";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     flake-parts.url = "github:hercules-ci/flake-parts";
   };
 
